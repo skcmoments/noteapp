@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudNotes Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glass-bg"></div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">Cloud<span>Notes</span></div>
+            <div class="search-box">
+                <input type="text" id="search-bar" placeholder="Search your thoughts...">
+            </div>
+        </header>
+
+        <section class="input-section">
+            <div class="note-input-card">
+                <input type="text" id="note-title" placeholder="Note Title">
+                <select id="note-category">
+                    <option value="General">📁 General</option>
+                    <option value="Work">💼 Work</option>
+                    <option value="Personal">🏠 Personal</option>
+                    <option value="Ideas">💡 Ideas</option>
+                </select>
+                <textarea id="note-content" placeholder="Type your note here..."></textarea>
+                <button id="save-btn">Save Note</button>
+            </div>
+        </section>
+
+        <main id="notes-list" class="notes-grid">
+            </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

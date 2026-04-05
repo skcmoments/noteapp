@@ -1,0 +1,111 @@
+:root {
+    --primary: #6366f1;
+    --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 0;
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+.app-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.logo { font-size: 24px; font-weight: 800; }
+.logo span { color: var(--primary); }
+
+#search-bar {
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: 1px solid #ddd;
+    width: 250px;
+    outline: none;
+}
+
+/* Input Card */
+.note-input-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+    max-width: 500px;
+    margin: 0 auto 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, textarea, select {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-family: inherit;
+    outline: none;
+}
+
+textarea { height: 120px; resize: none; }
+
+#save-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#save-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(99, 102, 241, 0.3); }
+
+/* Notes Grid */
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.note-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: var(--card-shadow);
+    border-left: 6px solid #94a3b8;
+    transition: 0.3s;
+}
+
+.note-card:hover { transform: scale(1.02); }
+
+/* Dynamic Colors */
+.note-card.Work { border-left-color: #ef4444; }
+.note-card.Personal { border-left-color: #22c55e; }
+.note-card.Ideas { border-left-color: #f59e0b; }
+
+.note-card h3 { margin: 0 0 10px; font-size: 1.2rem; }
+.note-card p { font-size: 0.95rem; color: #64748b; line-height: 1.5; }
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.delete-btn { color: #ef4444; cursor: pointer; border: none; background: none; font-weight: 700; }
